@@ -1,0 +1,12 @@
+Reading pref.tcl
+
+# 2021.2_1
+
+# ** Error (suppressible): (vsim-7031) Bad value ("EED") specified for Sv_Seed interpreted as 0.
+# vsim -coverage -c -sv_seed EED -do "run -all; coverage save -onexit OV_REPORT; quit" "+UVM_TESTNAME=EST" "+UVM_CONFIG_TRACE" work.axi_interconnect_top -suppress 12003 -suppress 3053 -suppress 3009 -suppress 3839 
+# Start time: 14:31:28 on May 19,2025
+# ** Error (suppressible): (vsim-19) Failed to access library 'work' at "work".
+# No such file or directory. (errno = ENOENT)
+# Error loading design
+# End time: 14:31:28 on May 19,2025, Elapsed time: 0:00:00
+# Errors: 2, Warnings: 0

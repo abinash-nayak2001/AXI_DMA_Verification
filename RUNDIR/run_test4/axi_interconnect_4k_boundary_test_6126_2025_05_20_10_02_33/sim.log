@@ -1,0 +1,21 @@
+Reading pref.tcl
+
+# 2021.2_1
+
+# vsim -coverage -c -do "run -all; exit" -suppress 12003 -suppress 3053 -suppress 3009 -suppress 3839 "+UVM_CONFIG_TRACE" -sv_seed 5328 axi_interconnect_top "+UVM_TESTNAME=axi_interconnect_4k_boundary_test" 
+# Start time: 10:02:36 on May 20,2025
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: /home/padmavathi/Downloads/axi_repo_project_ral/axi_repo_project_apr18th_2025/axi_repo_project//RTL//dma_axi32.v(209): (vopt-2241) Connection width does not match width of port 'AWLEN'. The port definition is at: /home/padmavathi/Downloads/axi_repo_project_ral/axi_repo_project_apr18th_2025/axi_repo_project//RTL//AXI_APB_Bridge.v(42).
+# ** Warning: /home/padmavathi/Downloads/axi_repo_project_ral/axi_repo_project_apr18th_2025/axi_repo_project//RTL//dma_axi32.v(209): (vopt-2241) Connection width does not match width of port 'PADDR'. The port definition is at: /home/padmavathi/Downloads/axi_repo_project_ral/axi_repo_project_apr18th_2025/axi_repo_project//RTL//AXI_APB_Bridge.v(64).
+# ** Warning: /home/padmavathi/Downloads/axi_repo_project_ral/axi_repo_project_apr18th_2025/axi_repo_project//VERIF//top/axi_interconnect_veri_top.sv(221): (vopt-2241) Connection width does not match width of port 'scan_en'. The port definition is at: /home/padmavathi/Downloads/axi_repo_project_ral/axi_repo_project_apr18th_2025/axi_repo_project//RTL//dma_axi32.v(43).
+# ** Warning: /home/padmavathi/Downloads/axi_repo_project_ral/axi_repo_project_apr18th_2025/axi_repo_project//VERIF//top/axi_interconnect_veri_top.sv(221): (vopt-2241) Connection width does not match width of port 'periph_tx_req'. The port definition is at: /home/padmavathi/Downloads/axi_repo_project_ral/axi_repo_project_apr18th_2025/axi_repo_project//RTL//dma_axi32.v(46).
+# ** Warning: /home/padmavathi/Downloads/axi_repo_project_ral/axi_repo_project_apr18th_2025/axi_repo_project//VERIF//top/axi_interconnect_veri_top.sv(221): (vopt-2241) Connection width does not match width of port 'periph_rx_req'. The port definition is at: /home/padmavathi/Downloads/axi_repo_project_ral/axi_repo_project_apr18th_2025/axi_repo_project//RTL//dma_axi32.v(48).
+# ** Warning: /home/padmavathi/Downloads/axi_repo_project_ral/axi_repo_project_apr18th_2025/axi_repo_project//VERIF//top/axi_interconnect_veri_top.sv(221): (vopt-2241) Connection width does not match width of port 'pclken'. The port definition is at: /home/padmavathi/Downloads/axi_repo_project_ral/axi_repo_project_apr18th_2025/axi_repo_project//RTL//dma_axi32.v(50).
+# ** Warning: /home/padmavathi/Downloads/axi_repo_project_ral/axi_repo_project_apr18th_2025/axi_repo_project//VERIF//top/axi_interconnect_veri_top.sv(221): (vopt-2241) Connection width does not match width of port 'ARADDR'. The port definition is at: /home/padmavathi/Downloads/axi_repo_project_ral/axi_repo_project_apr18th_2025/axi_repo_project//RTL//dma_axi32.v(56).
+# ** Warning: /home/padmavathi/Downloads/axi_repo_project_ral/axi_repo_project_apr18th_2025/axi_repo_project//VERIF//top/axi_interconnect_veri_top.sv(221): (vopt-2241) Connection width does not match width of port 'AWLEN'. The port definition is at: /home/padmavathi/Downloads/axi_repo_project_ral/axi_repo_project_apr18th_2025/axi_repo_project//RTL//dma_axi32.v(66).
+# ** Error (suppressible): /home/padmavathi/Downloads/axi_repo_project_ral/axi_repo_project_apr18th_2025/axi_repo_project//VERIF//top/axi_interconnect_veri_top.sv(221): (vopt-8884) Illegal output port connection for 'WID0' (44th connection) to reg type. 
+# Optimization failed
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=1, Warnings=8.
+# Error loading design
+# End time: 10:02:37 on May 20,2025, Elapsed time: 0:00:01
+# Errors: 1, Warnings: 8

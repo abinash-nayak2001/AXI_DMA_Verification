@@ -1,0 +1,4 @@
+  CREATE_STREAM @0 {NAME:pw_seq T:Transactions SCOPE:uvm_test_top.env.master_agt_1.sqr STREAM:2270}
+  CREATE_STREAM @3135000 {NAME:pr_seq T:Transactions SCOPE:uvm_test_top.env.master_agt_1.sqr STREAM:3603}
+  CREATE_STREAM @0 {NAME:pw_seq T:Transactions SCOPE:uvm_test_top.env.master_agt_1.sqr STREAM:2270}
+  CREATE_STREAM @3135000 {NAME:pr_seq T:Transactions SCOPE:uvm_test_top.env.master_agt_1.sqr STREAM:3645}

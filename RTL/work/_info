@@ -1,0 +1,33 @@
+m255
+K4
+z2
+!s11f vlog 2021.2_1 2021.05, May 15 2021
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 d/home/padmavathi/Downloads/axi_repo_project_ral/axi_repo_project_apr18th_2025/axi_repo_project/RTL
+vdma_axi32
+!s110 1746679182
+!i10b 1
+!s100 Fcm?RoC0^ziI:Ck>9b<eG2
+IL_`@f1I?iklGn4]jl;7Xf3
+R0
+w1740438660
+8dma_axi32.v
+Fdma_axi32.v
+!i122 0
+L0 40 286
+VDg1SIo80bB@j0V0VzS_@n1
+OL;L;2021.2_1;73
+r1
+!s85 0
+31
+!s108 1746679182.000000
+!s107 dma_axi32_defines.v|dma_axi32.v|
+!s90 dma_axi32.v|
+!i113 0
+o-L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+tCvgOpt 0

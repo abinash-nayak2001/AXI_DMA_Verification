@@ -1,0 +1,357 @@
+Reading pref.tcl
+
+# 2021.2_1
+
+# vsim -c -voptargs="+acc" -coverage -suppress 12003 -suppress 3053 -suppress 3009 -suppress 3839 "+UVM_CONFIG_TRACE" axi_interconnect_top -onfinish stop "+UVM_TESTNAME=my_dma_test" -do "log -r /* ; run -all ; coverage save -assert -directive -cvg -codeAll my_dma_test_cov.ucdb ; vcover report -html -output covhtmlreport_my_dma_test -details -assert -directive -cvg -code bcefst -threshL 50 -threshH 90 my_dma_test_cov.ucdb;quit" 
+# Start time: 13:13:46 on Dec 18,2025
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Note: (vopt-143) Recognized 1 FSM in module "dma_axi32_core0_ch_calc_joint(fast)".
+# ** Note: (vopt-143) Recognized 1 FSM in module "dma_axi32_core0_ch_calc_joint(fast__1)".
+# ** Note: (vopt-143) Recognized 1 FSM in module "dma_axi32_core0_ctrl(fast)".
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/RTL//dma_axi32_dual_core.v(217): (vopt-2685) [TFMPC] - Too few port connections for 'dma_axi32_core0_top'.  Expected 55, found 54.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/RTL//dma_axi32_dual_core.v(217): (vopt-2718) [TFMPC] - Missing connection for port 'pready'.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/RTL//dma_axi32_core0_axim_rd.v(153): (vopt-2685) [TFMPC] - Too few port connections for 'dma_axi32_axim_rcmd'.  Expected 28, found 27.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/RTL//dma_axi32_core0_axim_rd.v(153): (vopt-2718) [TFMPC] - Missing connection for port 'joint_pending'.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/RTL//dma_axi32_core0_axim_wr.v(132): (vopt-2685) [TFMPC] - Too few port connections for 'dma_axi32_axim_wcmd'.  Expected 28, found 27.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/RTL//dma_axi32_core0_axim_wr.v(132): (vopt-2718) [TFMPC] - Missing connection for port 'joint_pending'.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/RTL//dma_axi32_core0_channels.v(432): (vopt-2685) [TFMPC] - Too few port connections for 'dma_axi32_core0_ch0'.  Expected 90, found 89.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/RTL//dma_axi32_core0_channels.v(432): (vopt-2718) [TFMPC] - Missing connection for port 'wr_incr'.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/RTL//dma_axi32_core0_channels.v(547): (vopt-2685) [TFMPC] - Too few port connections for 'dma_axi32_core0_ch_empty1'.  Expected 90, found 89.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/RTL//dma_axi32_core0_channels.v(547): (vopt-2718) [TFMPC] - Missing connection for port 'wr_incr'.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/RTL//dma_axi32_core0_channels.v(662): (vopt-2685) [TFMPC] - Too few port connections for 'dma_axi32_core0_ch_empty2'.  Expected 90, found 89.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/RTL//dma_axi32_core0_channels.v(662): (vopt-2718) [TFMPC] - Missing connection for port 'wr_incr'.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/RTL//dma_axi32_core0_channels.v(777): (vopt-2685) [TFMPC] - Too few port connections for 'dma_axi32_core0_ch_empty3'.  Expected 90, found 89.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/RTL//dma_axi32_core0_channels.v(777): (vopt-2718) [TFMPC] - Missing connection for port 'wr_incr'.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/RTL//dma_axi32_core0_channels.v(892): (vopt-2685) [TFMPC] - Too few port connections for 'dma_axi32_core0_ch_empty4'.  Expected 90, found 89.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/RTL//dma_axi32_core0_channels.v(892): (vopt-2718) [TFMPC] - Missing connection for port 'wr_incr'.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/RTL//dma_axi32_core0_channels.v(1007): (vopt-2685) [TFMPC] - Too few port connections for 'dma_axi32_core0_ch_empty5'.  Expected 90, found 89.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/RTL//dma_axi32_core0_channels.v(1007): (vopt-2718) [TFMPC] - Missing connection for port 'wr_incr'.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/RTL//dma_axi32_core0_channels.v(1122): (vopt-2685) [TFMPC] - Too few port connections for 'dma_axi32_core0_ch_empty6'.  Expected 90, found 89.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/RTL//dma_axi32_core0_channels.v(1122): (vopt-2718) [TFMPC] - Missing connection for port 'wr_incr'.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/RTL//dma_axi32_core0_channels.v(1237): (vopt-2685) [TFMPC] - Too few port connections for 'dma_axi32_core0_ch_empty7'.  Expected 90, found 89.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/RTL//dma_axi32_core0_channels.v(1237): (vopt-2718) [TFMPC] - Missing connection for port 'wr_incr'.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/RTL/axi_fifo_wr.v(358): (vopt-2697) Start index 19 of part-select into 'm_axi_w_reg' is out of bounds.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/RTL/axi_fifo_wr.v(358): (vopt-2697) End index 19 of part-select into 'm_axi_w_reg' is out of bounds.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/RTL/axi_fifo_wr.v(358): (vopt-2697) Start index 145 of part-select into 'm_axi_w_reg' is out of bounds.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/RTL/axi_fifo_wr.v(358): (vopt-2697) End index 145 of part-select into 'm_axi_w_reg' is out of bounds.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/RTL/axi_fifo_wr.v(358): (vopt-2697) Start index 37 of part-select into 'm_axi_w_reg' is out of bounds.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/RTL/axi_fifo_wr.v(358): (vopt-2697) End index 37 of part-select into 'm_axi_w_reg' is out of bounds.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/RTL/axi_fifo_wr.v(358): (vopt-2697) Start index 10 of part-select into 'm_axi_w_reg' is out of bounds.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/RTL/axi_fifo_wr.v(358): (vopt-2697) End index 10 of part-select into 'm_axi_w_reg' is out of bounds.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/RTL/axi_fifo_wr.v(358): (vopt-2697) Start index 19 of part-select into 'm_axi_w_reg' is out of bounds.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/RTL/axi_fifo_wr.v(358): (vopt-2697) End index 19 of part-select into 'm_axi_w_reg' is out of bounds.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/RTL/axi_fifo_wr.v(358): (vopt-2697) Start index 10 of part-select into 'm_axi_w_reg' is out of bounds.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/RTL/axi_fifo_wr.v(358): (vopt-2697) End index 10 of part-select into 'm_axi_w_reg' is out of bounds.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/RTL/axi_fifo_wr.v(358): (vopt-2697) Start index 145 of part-select into 'm_axi_w_reg' is out of bounds.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/RTL/axi_fifo_wr.v(358): (vopt-2697) End index 145 of part-select into 'm_axi_w_reg' is out of bounds.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/RTL/axi_fifo_wr.v(358): (vopt-2697) Start index 73 of part-select into 'm_axi_w_reg' is out of bounds.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/RTL/axi_fifo_wr.v(358): (vopt-2697) End index 73 of part-select into 'm_axi_w_reg' is out of bounds.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/RTL/axi_fifo_wr.v(358): (vopt-2697) Start index 37 of part-select into 'm_axi_w_reg' is out of bounds.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/RTL/axi_fifo_wr.v(358): (vopt-2697) End index 37 of part-select into 'm_axi_w_reg' is out of bounds.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/RTL/axi_fifo_rd.v(318): (vopt-2697) Start index 28 of part-select into 's_axi_r_reg' is out of bounds.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/RTL/axi_fifo_rd.v(318): (vopt-2697) End index 28 of part-select into 's_axi_r_reg' is out of bounds.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/RTL/axi_fifo_rd.v(318): (vopt-2697) Start index 140 of part-select into 's_axi_r_reg' is out of bounds.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/RTL/axi_fifo_rd.v(318): (vopt-2697) End index 140 of part-select into 's_axi_r_reg' is out of bounds.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/RTL/axi_fifo_rd.v(318): (vopt-2697) Start index 44 of part-select into 's_axi_r_reg' is out of bounds.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/RTL/axi_fifo_rd.v(318): (vopt-2697) End index 44 of part-select into 's_axi_r_reg' is out of bounds.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/RTL/axi_fifo_rd.v(318): (vopt-2697) Start index 20 of part-select into 's_axi_r_reg' is out of bounds.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/RTL/axi_fifo_rd.v(318): (vopt-2697) End index 20 of part-select into 's_axi_r_reg' is out of bounds.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/RTL/axi_fifo_rd.v(318): (vopt-2697) Start index 30 of part-select into 's_axi_r_reg' is out of bounds.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/RTL/axi_fifo_rd.v(318): (vopt-2697) End index 30 of part-select into 's_axi_r_reg' is out of bounds.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/RTL/axi_fifo_rd.v(318): (vopt-2697) Start index 22 of part-select into 's_axi_r_reg' is out of bounds.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/RTL/axi_fifo_rd.v(318): (vopt-2697) End index 22 of part-select into 's_axi_r_reg' is out of bounds.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/RTL/axi_fifo_rd.v(318): (vopt-2697) Start index 142 of part-select into 's_axi_r_reg' is out of bounds.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/RTL/axi_fifo_rd.v(318): (vopt-2697) End index 142 of part-select into 's_axi_r_reg' is out of bounds.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/RTL/axi_fifo_rd.v(318): (vopt-2697) Start index 78 of part-select into 's_axi_r_reg' is out of bounds.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/RTL/axi_fifo_rd.v(318): (vopt-2697) End index 78 of part-select into 's_axi_r_reg' is out of bounds.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/RTL/axi_fifo_rd.v(318): (vopt-2697) Start index 46 of part-select into 's_axi_r_reg' is out of bounds.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/RTL/axi_fifo_rd.v(318): (vopt-2697) End index 46 of part-select into 's_axi_r_reg' is out of bounds.
+# ** Note: (vopt-143) Recognized 2 FSMs in module "AXI_APB_Bridge(fast)".
+# ** Note: (vopt-143) Recognized 1 FSM in module "axi_adapter_wr(fast__4)".
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/RTL/axi_adapter_wr.v(385): (vopt-2697) MSB -1 of part-select into 's_axi_awaddr' is out of bounds.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/RTL/axi_adapter_wr.v(387): (vopt-2697) MSB -1 of part-select into 's_axi_awaddr' is out of bounds.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/RTL/axi_adapter_wr.v(417): (vopt-2697) MSB -1 of part-select into 'addr_reg' is out of bounds.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/RTL/axi_adapter_wr.v(440): (vopt-2697) MSB -1 of part-select into 'addr_reg' is out of bounds.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/RTL/axi_adapter_wr.v(441): (vopt-2697) MSB -1 of part-select into 'addr_reg' is out of bounds.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/RTL/axi_adapter_wr.v(445): (vopt-2697) MSB -1 of part-select into 'addr_reg' is out of bounds.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/RTL/axi_adapter_wr.v(446): (vopt-2697) MSB -1 of part-select into 'addr_reg' is out of bounds.
+# ** Note: (vopt-143) Recognized 1 FSM in module "axi_adapter_wr(fast__5)".
+# ** Note: (vopt-143) Recognized 1 FSM in module "axi_adapter_wr(fast__6)".
+# ** Note: (vopt-143) Recognized 1 FSM in module "axi_adapter_wr(fast__7)".
+# ** Note: (vopt-143) Recognized 1 FSM in module "axi_adapter_wr(fast__8)".
+# ** Note: (vopt-143) Recognized 1 FSM in module "axi_adapter_rd(fast)".
+# ** Note: (vopt-143) Recognized 1 FSM in module "axi_adapter_rd(fast__1)".
+# ** Note: (vopt-143) Recognized 1 FSM in module "axi_adapter_rd(fast__2)".
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/RTL/axi_adapter_rd.v(502): (vopt-2697) MSB -1 of part-select into 'addr_reg' is out of bounds.
+# ** Note: (vopt-143) Recognized 1 FSM in module "axi_adapter_rd(fast__3)".
+# ** Note: (vopt-143) Recognized 1 FSM in module "axi_adapter_rd(fast__4)".
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/RTL/axi_adapter_rd.v(337): (vopt-2697) MSB -1 of part-select into 's_axi_araddr' is out of bounds.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/RTL/axi_adapter_rd.v(339): (vopt-2697) MSB -1 of part-select into 's_axi_araddr' is out of bounds.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/RTL/axi_adapter_rd.v(368): (vopt-2697) MSB -1 of part-select into 'addr_reg' is out of bounds.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/RTL/axi_adapter_rd.v(393): (vopt-2697) MSB -1 of part-select into 'addr_reg' is out of bounds.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/RTL/axi_adapter_rd.v(420): (vopt-2697) MSB -1 of part-select into 'addr_reg' is out of bounds.
+# ** Note: (vopt-143) Recognized 1 FSM in module "axi_adapter_rd(fast__5)".
+# ** Note: (vopt-143) Recognized 1 FSM in module "axi_adapter_rd(fast__6)".
+# ** Note: (vopt-143) Recognized 1 FSM in module "axi_adapter_rd(fast__7)".
+# ** Note: (vopt-143) Recognized 1 FSM in module "axi_adapter_rd(fast__8)".
+# ** Note: (vopt-143) Recognized 1 FSM in module "axi_crossbar_addr(fast)".
+# ** Note: (vopt-143) Recognized 1 FSM in module "axi_crossbar_addr(fast__1)".
+# ** Note: (vopt-143) Recognized 1 FSM in module "axi_crossbar_addr(fast__2)".
+# ** Note: (vopt-143) Recognized 1 FSM in module "axi_crossbar_addr(fast__3)".
+# ** Note: (vopt-143) Recognized 1 FSM in module "axi_crossbar_addr(fast__4)".
+# ** Note: (vopt-143) Recognized 1 FSM in module "axi_crossbar_addr(fast__5)".
+# ** Note: (vopt-143) Recognized 1 FSM in module "axi_crossbar_addr(fast__6)".
+# ** Note: (vopt-143) Recognized 1 FSM in module "axi_crossbar_addr(fast__7)".
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/VERIF//AXI_ENV/axi_interconnect_wrapper.sv(335): (vopt-2685) [TFMPC] - Too few port connections for 'coupler_wrapper_instance'.  Expected 90, found 88.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/VERIF//AXI_ENV/axi_interconnect_wrapper.sv(335): (vopt-2718) [TFMPC] - Missing connection for port 's_axi_arregion'.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/VERIF//AXI_ENV/axi_interconnect_wrapper.sv(335): (vopt-2718) [TFMPC] - Missing connection for port 's_axi_awregion'.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/VERIF//AXI_ENV/axi_interconnect_wrapper.sv(335): (vopt-2685) [TFMPC] - Too few port connections for 'coupler_wrapper_instance'.  Expected 90, found 88.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/VERIF//AXI_ENV/axi_interconnect_wrapper.sv(335): (vopt-2718) [TFMPC] - Missing connection for port 's_axi_arregion'.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/VERIF//AXI_ENV/axi_interconnect_wrapper.sv(335): (vopt-2718) [TFMPC] - Missing connection for port 's_axi_awregion'.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/VERIF//AXI_ENV/axi_interconnect_wrapper.sv(335): (vopt-2685) [TFMPC] - Too few port connections for 'coupler_wrapper_instance'.  Expected 90, found 88.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/VERIF//AXI_ENV/axi_interconnect_wrapper.sv(335): (vopt-2718) [TFMPC] - Missing connection for port 's_axi_arregion'.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/VERIF//AXI_ENV/axi_interconnect_wrapper.sv(335): (vopt-2718) [TFMPC] - Missing connection for port 's_axi_awregion'.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/VERIF//AXI_ENV/axi_interconnect_wrapper.sv(335): (vopt-2685) [TFMPC] - Too few port connections for 'coupler_wrapper_instance'.  Expected 90, found 88.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/VERIF//AXI_ENV/axi_interconnect_wrapper.sv(335): (vopt-2718) [TFMPC] - Missing connection for port 's_axi_arregion'.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/VERIF//AXI_ENV/axi_interconnect_wrapper.sv(335): (vopt-2718) [TFMPC] - Missing connection for port 's_axi_awregion'.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/VERIF//AXI_ENV/axi_interconnect_wrapper.sv(535): (vopt-2697) Start index 16 of part-select into 's_axi_awcache' is out of bounds.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/VERIF//AXI_ENV/axi_interconnect_wrapper.sv(535): (vopt-2697) End index 19 of part-select into 's_axi_awcache' is out of bounds.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/VERIF//AXI_ENV/axi_interconnect_wrapper.sv(535): (vopt-2697) Start index 20 of part-select into 's_axi_awcache' is out of bounds.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/VERIF//AXI_ENV/axi_interconnect_wrapper.sv(535): (vopt-2697) End index 23 of part-select into 's_axi_awcache' is out of bounds.
+# ** Note: (vopt-143) Recognized 1 FSM in module "axi_adapter_wr(fast)".
+# ** Note: (vopt-143) Recognized 1 FSM in module "axi_adapter_wr(fast__1)".
+# ** Note: (vopt-143) Recognized 1 FSM in module "axi_adapter_wr(fast__2)".
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/RTL/axi_adapter_wr.v(551): (vopt-2697) MSB -1 of part-select into 'addr_reg' is out of bounds.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/RTL/axi_adapter_wr.v(552): (vopt-2697) MSB -1 of part-select into 'addr_reg' is out of bounds.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/RTL/axi_adapter_wr.v(579): (vopt-2697) MSB -1 of part-select into 'addr_reg' is out of bounds.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/RTL/axi_adapter_wr.v(580): (vopt-2697) MSB -1 of part-select into 'addr_reg' is out of bounds.
+# ** Note: (vopt-143) Recognized 1 FSM in module "axi_adapter_wr(fast__3)".
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/VERIF//seq//axi_burst_write_seq.svh(70): (vopt-2240) Treating stand-alone use of function 'randomize' as an implicit VOID cast.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/VERIF//env//axi_scoreboard.sv(250): (vopt-2240) Treating stand-alone use of function 'pop_front' as an implicit VOID cast.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/VERIF//env//axi_scoreboard.sv(251): (vopt-2240) Treating stand-alone use of function 'pop_front' as an implicit VOID cast.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/VERIF//env//axi_scoreboard.sv(252): (vopt-2240) Treating stand-alone use of function 'pop_front' as an implicit VOID cast.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/VERIF//env//axi_scoreboard.sv(253): (vopt-2240) Treating stand-alone use of function 'pop_front' as an implicit VOID cast.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/VERIF//env//axi_scoreboard.sv(259): (vopt-2240) Treating stand-alone use of function 'pop_front' as an implicit VOID cast.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/VERIF//env//axi_scoreboard.sv(260): (vopt-2240) Treating stand-alone use of function 'pop_front' as an implicit VOID cast.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/VERIF//env//axi_scoreboard.sv(261): (vopt-2240) Treating stand-alone use of function 'pop_front' as an implicit VOID cast.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/VERIF//env//axi_scoreboard.sv(304): (vopt-2240) Treating stand-alone use of function 'pop_front' as an implicit VOID cast.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/VERIF//env//axi_scoreboard.sv(306): (vopt-2240) Treating stand-alone use of function 'pop_front' as an implicit VOID cast.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/VERIF//env//axi_scoreboard.sv(136): (vopt-2240) Treating stand-alone use of function 'pkt_compare' as an implicit VOID cast.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/VERIF//env//axi_scoreboard.sv(94): (vopt-2240) Treating stand-alone use of function 'reference_queues' as an implicit VOID cast.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/VERIF//env//axi_scoreboard.sv(99): (vopt-2240) Treating stand-alone use of function 'reference_queues' as an implicit VOID cast.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/VERIF//env//axi_scoreboard.sv(104): (vopt-2240) Treating stand-alone use of function 'reference_queues' as an implicit VOID cast.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/VERIF//env//axi_scoreboard.sv(109): (vopt-2240) Treating stand-alone use of function 'reference_queues' as an implicit VOID cast.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/VERIF//env//axi_scoreboard.sv(163): (vopt-2240) Treating stand-alone use of function 'pkt_compare' as an implicit VOID cast.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/VERIF//env//axi_scoreboard.sv(164): (vopt-2240) Treating stand-alone use of function 'pkt_compare' as an implicit VOID cast.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/VERIF//env//axi_scoreboard.sv(176): (vopt-2240) Treating stand-alone use of function 'pkt_compare' as an implicit VOID cast.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/VERIF//env//axi_scoreboard.sv(177): (vopt-2240) Treating stand-alone use of function 'pkt_compare' as an implicit VOID cast.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/VERIF//env//axi_scoreboard.sv(190): (vopt-2240) Treating stand-alone use of function 'pkt_compare' as an implicit VOID cast.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/VERIF//env//axi_scoreboard.sv(191): (vopt-2240) Treating stand-alone use of function 'pkt_compare' as an implicit VOID cast.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/VERIF//env//axi_scoreboard.sv(201): (vopt-2240) Treating stand-alone use of function 'pkt_compare' as an implicit VOID cast.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/VERIF//env//axi_scoreboard.sv(202): (vopt-2240) Treating stand-alone use of function 'pkt_compare' as an implicit VOID cast.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/VERIF//env//axi_scoreboard.sv(212): (vopt-2240) Treating stand-alone use of function 'pkt_compare' as an implicit VOID cast.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/VERIF//env//axi_scoreboard.sv(213): (vopt-2240) Treating stand-alone use of function 'pkt_compare' as an implicit VOID cast.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/VERIF//env//axi_scoreboard.sv(223): (vopt-2240) Treating stand-alone use of function 'pkt_compare' as an implicit VOID cast.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/VERIF//env//axi_scoreboard.sv(224): (vopt-2240) Treating stand-alone use of function 'pkt_compare' as an implicit VOID cast.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/VERIF//env//axi_scoreboard.sv(114): (vopt-2250) Function "reference_queues" has no return value assignment.
+# ** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/VERIF//env//axi_scoreboard.sv(229): (vopt-2250) Function "pkt_compare" has no return value assignment.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=120.
+# //  Questa Sim-64
+# //  Version 2021.2_1 linux_x86_64 May 15 2021
+# //
+# //  Copyright 1991-2021 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  QuestaSim and its associated documentation contain trade
+# //  secrets and commercial or financial information that are the property of
+# //  Mentor Graphics Corporation and are privileged, confidential,
+# //  and exempt from disclosure under the Freedom of Information Act,
+# //  5 U.S.C. Section 552. Furthermore, this information
+# //  is prohibited from disclosure under the Trade Secrets Act,
+# //  18 U.S.C. Section 1905.
+# //
+# Loading sv_std.std
+# Loading work.axi_footprint_interface(fast)
+# Loading work.axi_parameter_pkg(fast)
+# Loading mtiUvm.uvm_pkg(fast)
+# Loading work.DMA_ral_pkg(fast)
+# Loading work.axi_agent_pkg(fast)
+# Loading work.axi_vip_test_pkg(fast)
+# Loading work.axi_interconnect_veri_top_sv_unit(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading work.axi_interconnect_top(fast)
+# Loading work.axi_interface(fast__1)
+# Loading work.axi_footprint_interface_sv_unit(fast)
+# Loading work.axi_footprint_interface(fast__2)
+# Loading work.axi_interface(fast__2)
+# Loading work.axi_footprint_interface(fast__3)
+# Loading work.axi_interface(fast__3)
+# Loading work.axi_footprint_interface(fast__4)
+# Loading work.axi_interface(fast__4)
+# Loading work.axi_footprint_interface(fast__5)
+# Loading work.axi_interface(fast__5)
+# Loading work.axi_footprint_interface(fast__6)
+# Loading work.axi_interface(fast__6)
+# Loading work.axi_footprint_interface(fast__7)
+# Loading work.axi_interface(fast__7)
+# Loading work.axi_footprint_interface(fast__8)
+# Loading work.axi_interface(fast__8)
+# Loading work.axi_footprint_interface(fast__9)
+# Loading work.axi_interface(fast__9)
+# Loading work.axi_footprint_interface(fast__10)
+# Loading work.axi_interface(fast__10)
+# Loading work.axi_interconnect_pkg(fast)
+# Loading work.axi_interconnect_wrapper_sv_unit(fast)
+# Loading work.axi_interconnect_wrapper(fast)
+# Loading work.axi_slave_interface_coupler(fast)
+# Loading work.axi_fifo(fast)
+# Loading work.axi_fifo_wr(fast)
+# Loading work.axi_fifo_rd(fast)
+# Loading work.axi_adapter(fast)
+# Loading work.axi_adapter_wr(fast)
+# Loading work.axi_adapter_rd(fast)
+# Loading work.axi_slave_interface_coupler(fast__1)
+# Loading work.axi_fifo(fast__1)
+# Loading work.axi_fifo_wr(fast__1)
+# Loading work.axi_fifo_rd(fast__1)
+# Loading work.axi_adapter(fast__1)
+# Loading work.axi_adapter_wr(fast__1)
+# Loading work.axi_adapter_rd(fast__1)
+# Loading work.axi_slave_interface_coupler(fast__2)
+# Loading work.axi_fifo(fast__2)
+# Loading work.axi_fifo_wr(fast__2)
+# Loading work.axi_fifo_rd(fast__2)
+# Loading work.axi_adapter(fast__2)
+# Loading work.axi_adapter_wr(fast__2)
+# Loading work.axi_adapter_rd(fast__2)
+# Loading work.axi_slave_interface_coupler(fast__3)
+# Loading work.axi_fifo(fast__3)
+# Loading work.axi_fifo_wr(fast__3)
+# Loading work.axi_fifo_rd(fast__3)
+# Loading work.axi_adapter(fast__3)
+# Loading work.axi_adapter_wr(fast__3)
+# Loading work.axi_adapter_rd(fast__3)
+# Loading work.axi_master_interface_coupler_wrapper(fast)
+# Loading work.axi_fifo(fast__4)
+# Loading work.axi_fifo_wr(fast__4)
+# Loading work.axi_fifo_rd(fast__4)
+# Loading work.axi_adapter(fast__4)
+# Loading work.axi_adapter_wr(fast__4)
+# Loading work.axi_adapter_rd(fast__4)
+# Loading work.axi_master_interface_coupler_wrapper(fast__1)
+# Loading work.axi_fifo(fast__5)
+# Loading work.axi_fifo_wr(fast__5)
+# Loading work.axi_fifo_rd(fast__5)
+# Loading work.axi_adapter(fast__5)
+# Loading work.axi_adapter_wr(fast__5)
+# Loading work.axi_adapter_rd(fast__5)
+# Loading work.axi_master_interface_coupler_wrapper(fast__2)
+# Loading work.axi_fifo(fast__6)
+# Loading work.axi_fifo_wr(fast__6)
+# Loading work.axi_fifo_rd(fast__6)
+# Loading work.axi_adapter(fast__6)
+# Loading work.axi_adapter_wr(fast__6)
+# Loading work.axi_adapter_rd(fast__6)
+# Loading work.axi_master_interface_coupler_wrapper(fast__3)
+# Loading work.axi_fifo(fast__7)
+# Loading work.axi_fifo_wr(fast__7)
+# Loading work.axi_fifo_rd(fast__7)
+# Loading work.axi_adapter(fast__7)
+# Loading work.axi_adapter_wr(fast__7)
+# Loading work.axi_adapter_rd(fast__7)
+# Loading work.axi_master_interface_coupler_wrapper(fast__4)
+# Loading work.axi_fifo(fast__8)
+# Loading work.axi_fifo_wr(fast__8)
+# Loading work.axi_fifo_rd(fast__8)
+# Loading work.axi_adapter(fast__8)
+# Loading work.axi_adapter_wr(fast__8)
+# Loading work.axi_adapter_rd(fast__8)
+# Loading work.axi_crossbar(fast)
+# Loading work.axi_crossbar_wr(fast)
+# Loading work.axi_crossbar_addr(fast)
+# Loading work.arbiter(fast)
+# Loading work.priority_encoder(fast)
+# Loading work.axi_register_wr(fast)
+# Loading work.axi_crossbar_addr(fast__1)
+# Loading work.axi_crossbar_addr(fast__2)
+# Loading work.axi_crossbar_addr(fast__3)
+# Loading work.arbiter(fast__1)
+# Loading work.priority_encoder(fast__1)
+# Loading work.axi_register_wr(fast__1)
+# Loading work.axi_crossbar_rd(fast)
+# Loading work.axi_crossbar_addr(fast__4)
+# Loading work.axi_register_rd(fast)
+# Loading work.axi_crossbar_addr(fast__5)
+# Loading work.axi_crossbar_addr(fast__6)
+# Loading work.axi_crossbar_addr(fast__7)
+# Loading work.axi_register_rd(fast__1)
+# Loading work.dma_axi32(fast)
+# Loading work.AXI_APB_Bridge(fast)
+# Loading work.dma_axi32_dual_core(fast)
+# Loading work.dma_axi32_apb_mux(fast)
+# Loading work.dma_axi32_reg(fast)
+# Loading work.dma_axi32_reg_core0(fast)
+# Loading work.prgen_scatter8_1(fast)
+# Loading work.dma_axi32_core0_top(fast)
+# Loading work.dma_axi32_core0(fast)
+# Loading work.dma_axi32_core0_wdt(fast)
+# Loading work.dma_axi32_core0_arbiter(fast)
+# Loading work.dma_axi32_core0_ctrl(fast)
+# Loading work.dma_axi32_core0_axim_wr(fast)
+# Loading work.prgen_delay(fast)
+# Loading work.dma_axi32_core0_axim_cmd(fast)
+# Loading work.dma_axi32_core0_axim_timeout(fast)
+# Loading work.dma_axi32_core0_axim_wdata(fast)
+# Loading work.prgen_joint_stall(fast)
+# Loading work.prgen_delay(fast__1)
+# Loading work.prgen_fifo(fast)
+# Loading work.prgen_stall(fast)
+# Loading work.prgen_fifo(fast__1)
+# Loading work.prgen_fifo(fast__2)
+# Loading work.prgen_fifo(fast__3)
+# Loading work.dma_axi32_core0_axim_resp(fast)
+# Loading work.prgen_fifo(fast__4)
+# Loading work.dma_axi32_core0_axim_rd(fast)
+# Loading work.dma_axi32_core0_axim_rdata(fast)
+# Loading work.dma_axi32_core0_channels(fast)
+# Loading work.dma_axi32_core0_channels_apb_mux(fast)
+# Loading work.prgen_demux8(fast)
+# Loading work.prgen_mux8(fast)
+# Loading work.dma_axi32_core0_channels_mux(fast)
+# Loading work.prgen_or8(fast)
+# Loading work.prgen_or8(fast__1)
+# Loading work.prgen_or8(fast__2)
+# Loading work.prgen_mux8(fast__1)
+# Loading work.prgen_mux8(fast__2)
+# Loading work.prgen_mux8(fast__3)
+# Loading work.prgen_mux8(fast__4)
+# Loading work.dma_axi32_core0_ch(fast)
+# Loading work.dma_axi32_core0_ch_reg(fast)
+# Loading work.dma_axi32_core0_ch_reg_size(fast)
+# Loading work.prgen_min2(fast)
+# Loading work.prgen_rawstat(fast)
+# Loading work.dma_axi32_core0_ch_offsets(fast)
+# Loading work.dma_axi32_core0_ch_remain(fast)
+# Loading work.dma_axi32_core0_ch_outs(fast)
+# Loading work.dma_axi32_core0_ch_calc(fast)
+# Loading work.dma_axi32_core0_ch_calc_addr(fast)
+# Loading work.dma_axi32_core0_ch_calc_size(fast)
+# Loading work.prgen_min3(fast)
+# Loading work.dma_axi32_core0_ch_calc_joint(fast)
+# Loading work.dma_axi32_core0_ch_calc(fast__1)
+# Loading work.dma_axi32_core0_ch_calc_size(fast__1)
+# Loading work.dma_axi32_core0_ch_calc_joint(fast__1)
+# Loading work.dma_axi32_core0_ch_periph_mux(fast)
+# Loading work.dma_axi32_core0_ch_fifo_ctrl(fast)
+# Loading work.dma_axi32_core0_ch_wr_slicer(fast)
+# Loading work.prgen_min2(fast__1)
+# Loading work.prgen_swap32(fast)
+# Loading work.dma_axi32_core0_ch_rd_slicer(fast)
+# Loading work.dma_axi32_core0_ch_fifo_ptr(fast)
+# Loading work.dma_axi32_core0_ch_fifo(fast)
+# Loading work.dma_axi32_core0_ch_empty(fast)
+# ** Error (suppressible): (vsim-2997) Cannot assign a packed type 'bit[31:0]' to an unpacked type 'reg[127:0]$[]'.
+#    Time: 0 ps  Iteration: 0  Region: /axi_vip_test_pkg File: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/VERIF//test//my_dma_test.sv Line: 62
+# Error loading design
+# End time: 13:13:50 on Dec 18,2025, Elapsed time: 0:00:04
+# Errors: 1, Warnings: 120

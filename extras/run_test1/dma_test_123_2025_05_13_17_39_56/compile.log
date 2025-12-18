@@ -1,0 +1,7 @@
+** Error: (vlog-7) Failed to open -f file "/axi_dma_filelist.f" in read mode.
+No such file or directory. (errno = ENOENT)
+QuestaSim-64 vlog 2021.2_1 Compiler 2021.05 May 15 2021
+Start time: 17:39:57 on May 13,2025
+vlog -f /axi_dma_filelist.f 
+End time: 17:39:57 on May 13,2025, Elapsed time: 0:00:00
+Errors: 1, Warnings: 0

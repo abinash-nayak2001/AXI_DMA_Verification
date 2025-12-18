@@ -1,0 +1,9 @@
+  CREATE_STREAM @0 {NAME:pw_seq T:Transactions SCOPE:uvm_test_top.env.master_agt_0.sqr STREAM:2324}
+  CREATE_STREAM @1285000 {NAME:pr_seq T:Transactions SCOPE:uvm_test_top.env.master_agt_0.sqr STREAM:5937}
+  CREATE_STREAM @1435000 {NAME:pw_seq1 T:Transactions SCOPE:uvm_test_top.env.master_agt_1.sqr STREAM:6437}
+  CREATE_STREAM @2435000 {NAME:pr_seq1 T:Transactions SCOPE:uvm_test_top.env.master_agt_1.sqr STREAM:11013}
+  CREATE_STREAM @22585000 {NAME:pw_seq3 T:Transactions SCOPE:uvm_test_top.env.master_agt_1.sqr STREAM:20061}
+  CREATE_STREAM @22585000 {NAME:pw_seq_u T:Transactions SCOPE:uvm_test_top.env.master_agt_0.sqr STREAM:20075}
+  CREATE_STREAM @23735000 {NAME:pr_seq_u T:Transactions SCOPE:uvm_test_top.env.master_agt_0.sqr STREAM:23907}
+  CREATE_STREAM @23885000 {NAME:pw_seq1_u T:Transactions SCOPE:uvm_test_top.env.master_agt_1.sqr STREAM:24294}
+  CREATE_STREAM @25035000 {NAME:pr_seq1_u T:Transactions SCOPE:uvm_test_top.env.master_agt_1.sqr STREAM:29673}

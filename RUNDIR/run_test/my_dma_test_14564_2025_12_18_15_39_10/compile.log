@@ -1,0 +1,140 @@
+QuestaSim-64 vlog 2021.2_1 Compiler 2021.05 May 15 2021
+Start time: 15:39:10 on Dec 18,2025
+vlog -f /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/axi_dma_filelist.f 
+-- Compiling module dma_axi32
+-- Compiling module dma_axi32_dual_core
+-- Compiling module dma_axi32_apb_mux
+-- Compiling module dma_axi32_reg
+-- Compiling module dma_axi32_reg_core0
+-- Compiling module prgen_scatter8_1
+-- Compiling module dma_axi32_core0_top
+-- Compiling module dma_axi32_core0
+-- Compiling module dma_axi32_core0_wdt
+-- Compiling module dma_axi32_core0_arbiter
+-- Compiling module dma_axi32_core0_ctrl
+-- Compiling module dma_axi32_core0_axim_wr
+-- Compiling module dma_axi32_core0_axim_cmd
+-- Compiling module dma_axi32_core0_axim_timeout
+-- Compiling module dma_axi32_core0_axim_wdata
+-- Compiling module prgen_joint_stall
+-- Compiling module prgen_fifo
+-- Compiling module prgen_stall
+-- Compiling module dma_axi32_core0_axim_resp
+-- Compiling module dma_axi32_core0_axim_rd
+-- Compiling module dma_axi32_core0_axim_rdata
+-- Compiling module dma_axi32_core0_channels
+-- Compiling module dma_axi32_core0_channels_apb_mux
+-- Compiling module dma_axi32_core0_channels_mux
+-- Compiling module prgen_or8
+-- Compiling module prgen_mux8
+-- Compiling module prgen_demux8
+-- Compiling module dma_axi32_core0_ch
+-- Compiling module dma_axi32_core0_ch_reg
+-- Compiling module dma_axi32_core0_ch_reg_size
+-- Compiling module prgen_rawstat
+-- Compiling module dma_axi32_core0_ch_offsets
+-- Compiling module dma_axi32_core0_ch_remain
+-- Compiling module dma_axi32_core0_ch_outs
+-- Compiling module dma_axi32_core0_ch_calc
+-- Compiling module dma_axi32_core0_ch_calc_addr
+-- Compiling module dma_axi32_core0_ch_calc_size
+-- Compiling module prgen_min3
+-- Compiling module prgen_min2
+-- Compiling module dma_axi32_core0_ch_calc_joint
+-- Compiling module dma_axi32_core0_ch_periph_mux
+-- Compiling module dma_axi32_core0_ch_fifo_ctrl
+-- Compiling module dma_axi32_core0_ch_wr_slicer
+-- Compiling module prgen_swap32
+-- Compiling module dma_axi32_core0_ch_rd_slicer
+-- Compiling module dma_axi32_core0_ch_fifo_ptr
+-- Compiling module dma_axi32_core0_ch_fifo
+-- Compiling module dma_axi32_core0_ch_empty
+-- Compiling module prgen_delay
+-- Compiling module AXI_APB_Bridge
+-- Compiling package axi_parameter_pkg
+-- Compiling package DMA_ral_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/VERIF//ral/DMA_ral_pkg.sv(4): Using implicit +incdir+/home/anayak/Downloads/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Compiling package axi_agent_pkg
+-- Importing package DMA_ral_pkg
+-- Importing package axi_parameter_pkg
+** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/VERIF//seq//axi_burst_write_seq.svh(70): (vlog-2240) Treating stand-alone use of function 'randomize' as an implicit VOID cast.
+-- Compiling interface axi_interface
+-- Compiling package axi_footprint_interface_sv_unit
+-- Importing package axi_agent_pkg
+-- Compiling interface axi_footprint_interface
+** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/VERIF//interface/axi_footprint_interface.sv(419): (vlog-2225) Clocking block output wlast in clocking block axi_master_cb is not legal in this expression
+** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/VERIF//interface/axi_footprint_interface.sv(439): (vlog-2225) Clocking block output wdata in clocking block axi_master_cb is not legal in this expression
+** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/VERIF//interface/axi_footprint_interface.sv(876): (vlog-2225) Clocking block output bid in clocking block axi_slave_cb is not legal in this expression
+** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/VERIF//interface/axi_footprint_interface.sv(877): (vlog-2225) Clocking block output bresp in clocking block axi_slave_cb is not legal in this expression
+** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/VERIF//interface/axi_footprint_interface.sv(998): (vlog-2225) Clocking block output rlast in clocking block axi_slave_cb is not legal in this expression
+** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/VERIF//interface/axi_footprint_interface.sv(1018): (vlog-2225) Clocking block output rdata in clocking block axi_slave_cb is not legal in this expression
+** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/VERIF//interface/axi_footprint_interface.sv(1020): (vlog-2225) Clocking block output rresp in clocking block axi_slave_cb is not legal in this expression
+-- Compiling package axi_parameter_pkg
+** Warning: ** while parsing file included at /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/VERIF//top/axi_interconnect_veri_top.sv(12)
+** at /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/VERIF//AXI_ENV//axi_parameter_pkg.sv(1): (vlog-2275) Existing package 'axi_parameter_pkg' at /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/VERIF//AXI_ENV/axi_parameter_pkg.sv(1) will be overwritten.
+-- Compiling package axi_interconnect_veri_top_sv_unit
+-- Compiling package axi_parameter_pkg
+-- Compiling package axi_vip_test_pkg
+** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/VERIF//env//axi_scoreboard.sv(250): (vlog-2240) Treating stand-alone use of function 'pop_front' as an implicit VOID cast.
+** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/VERIF//env//axi_scoreboard.sv(251): (vlog-2240) Treating stand-alone use of function 'pop_front' as an implicit VOID cast.
+** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/VERIF//env//axi_scoreboard.sv(252): (vlog-2240) Treating stand-alone use of function 'pop_front' as an implicit VOID cast.
+** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/VERIF//env//axi_scoreboard.sv(253): (vlog-2240) Treating stand-alone use of function 'pop_front' as an implicit VOID cast.
+** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/VERIF//env//axi_scoreboard.sv(259): (vlog-2240) Treating stand-alone use of function 'pop_front' as an implicit VOID cast.
+** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/VERIF//env//axi_scoreboard.sv(260): (vlog-2240) Treating stand-alone use of function 'pop_front' as an implicit VOID cast.
+** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/VERIF//env//axi_scoreboard.sv(261): (vlog-2240) Treating stand-alone use of function 'pop_front' as an implicit VOID cast.
+** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/VERIF//env//axi_scoreboard.sv(304): (vlog-2240) Treating stand-alone use of function 'pop_front' as an implicit VOID cast.
+** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/VERIF//env//axi_scoreboard.sv(306): (vlog-2240) Treating stand-alone use of function 'pop_front' as an implicit VOID cast.
+** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/VERIF//env//axi_scoreboard.sv(136): (vlog-2240) Treating stand-alone use of function 'pkt_compare' as an implicit VOID cast.
+** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/VERIF//env//axi_scoreboard.sv(94): (vlog-2240) Treating stand-alone use of function 'reference_queues' as an implicit VOID cast.
+** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/VERIF//env//axi_scoreboard.sv(99): (vlog-2240) Treating stand-alone use of function 'reference_queues' as an implicit VOID cast.
+** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/VERIF//env//axi_scoreboard.sv(104): (vlog-2240) Treating stand-alone use of function 'reference_queues' as an implicit VOID cast.
+** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/VERIF//env//axi_scoreboard.sv(109): (vlog-2240) Treating stand-alone use of function 'reference_queues' as an implicit VOID cast.
+** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/VERIF//env//axi_scoreboard.sv(163): (vlog-2240) Treating stand-alone use of function 'pkt_compare' as an implicit VOID cast.
+** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/VERIF//env//axi_scoreboard.sv(164): (vlog-2240) Treating stand-alone use of function 'pkt_compare' as an implicit VOID cast.
+** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/VERIF//env//axi_scoreboard.sv(176): (vlog-2240) Treating stand-alone use of function 'pkt_compare' as an implicit VOID cast.
+** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/VERIF//env//axi_scoreboard.sv(177): (vlog-2240) Treating stand-alone use of function 'pkt_compare' as an implicit VOID cast.
+** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/VERIF//env//axi_scoreboard.sv(190): (vlog-2240) Treating stand-alone use of function 'pkt_compare' as an implicit VOID cast.
+** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/VERIF//env//axi_scoreboard.sv(191): (vlog-2240) Treating stand-alone use of function 'pkt_compare' as an implicit VOID cast.
+** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/VERIF//env//axi_scoreboard.sv(201): (vlog-2240) Treating stand-alone use of function 'pkt_compare' as an implicit VOID cast.
+** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/VERIF//env//axi_scoreboard.sv(202): (vlog-2240) Treating stand-alone use of function 'pkt_compare' as an implicit VOID cast.
+** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/VERIF//env//axi_scoreboard.sv(212): (vlog-2240) Treating stand-alone use of function 'pkt_compare' as an implicit VOID cast.
+** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/VERIF//env//axi_scoreboard.sv(213): (vlog-2240) Treating stand-alone use of function 'pkt_compare' as an implicit VOID cast.
+** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/VERIF//env//axi_scoreboard.sv(223): (vlog-2240) Treating stand-alone use of function 'pkt_compare' as an implicit VOID cast.
+** Warning: /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/VERIF//env//axi_scoreboard.sv(224): (vlog-2240) Treating stand-alone use of function 'pkt_compare' as an implicit VOID cast.
+-- Compiling module axi_interconnect_top
+-- Importing package axi_vip_test_pkg
+-- Compiling package axi_interconnect_pkg
+
+Top level modules:
+	axi_interconnect_top
+End time: 15:39:11 on Dec 18,2025, Elapsed time: 0:00:01
+Errors: 0, Warnings: 35
+QuestaSim-64 vlog 2021.2_1 Compiler 2021.05 May 15 2021
+Start time: 15:39:11 on Dec 18,2025
+vlog -coveropt 3 "+cover" -f /home/anayak/Downloads/axi_repo_with_Makefile_cov_working/cov_filelist.f 
+-- Compiling package axi_interconnect_wrapper_sv_unit
+-- Importing package axi_interconnect_pkg
+-- Compiling module axi_interconnect_wrapper
+-- Compiling module axi_master_interface_coupler_wrapper
+-- Compiling module axi_slave_interface_coupler
+-- Compiling module axi_fifo
+-- Compiling module axi_fifo_rd
+-- Compiling module axi_fifo_wr
+-- Compiling module axi_register
+-- Compiling module axi_register_rd
+-- Compiling module axi_register_wr
+-- Compiling module axi_adapter
+-- Compiling module axi_adapter_rd
+-- Compiling module axi_adapter_wr
+-- Compiling module axi_crossbar
+-- Compiling module axi_crossbar_addr
+-- Compiling module axi_crossbar_rd
+-- Compiling module axi_crossbar_wr
+-- Compiling module arbiter
+-- Compiling module priority_encoder
+
+Top level modules:
+	axi_interconnect_wrapper
+End time: 15:39:11 on Dec 18,2025, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0

@@ -1,0 +1,49 @@
+
+
+------------------------****************************START****************************************-------------------------
+monitor [write resp packet=0]
+-----------------------------------------------------------
+Name                    Type                Size  Value    
+-----------------------------------------------------------
+t                       uvm_sequence_item   -     @3305    
+  id                    integral            32    'h200    
+  prot                  integral            3     'h0      
+  addr                  integral            32    'h10     
+  data                  da(integral)        20    -        
+    [0]                 integral            128   'h2      
+    [1]                 integral            128   'h0      
+    [2]                 integral            128   'h0      
+    [3]                 integral            128   'h0      
+    [4]                 integral            128   'h4      
+    ...                 ...                 ...   ...      
+    [15]                integral            128   'h0      
+    [16]                integral            128   'ha      
+    [17]                integral            128   'h0      
+    [18]                integral            128   'h0      
+    [19]                integral            128   'h0      
+  burst_length          integral            32    'ha      
+  burst_type            integral            32    'h1      
+  byte_en               da(integral)        10    -        
+    [0]                 integral            16    'h3      
+    [1]                 integral            16    'h3      
+    [2]                 integral            16    'h3      
+    [3]                 integral            16    'h3      
+    [4]                 integral            16    'h3      
+    [5]                 integral            16    'h3      
+    [6]                 integral            16    'h3      
+    [7]                 integral            16    'h3      
+    [8]                 integral            16    'h3      
+    [9]                 integral            16    'h3      
+  byte_en_first_custom  integral            1     'h1      
+  byte_en_last_custom   integral            1     'h0      
+  byte_en_last          integral            16    'h0      
+  tr_size_in_bytes      integral            32    'h2      
+  transaction_cycles    integral            32    'h13     
+  op_type               axi_op_type_t       32    AXI_WRITE
+  req_res               req_res_identifier  32    REQUEST  
+  bresp                 integral            2     'h0      
+  rresp                 da(integral)        0     -        
+-----------------------------------------------------------
+
+------------------------------****************************END****************************************----------------------------
+

@@ -1,0 +1,360 @@
+
+
+------------------------****************************START****************************************-------------------------
+monitor [write req packet=0]
+-----------------------------------------------------------
+Name                    Type                Size  Value    
+-----------------------------------------------------------
+t                       uvm_sequence_item   -     @2463    
+  id                    integral            32    'h400    
+  prot                  integral            3     'h0X     
+  addr                  integral            32    'h0      
+  data                  da(integral)        4     -        
+    [0]                 integral            128   'ha      
+    [1]                 integral            128   'h0      
+    [2]                 integral            128   'h0      
+    [3]                 integral            128   'h0      
+  burst_length          integral            32    'h4      
+  burst_type            integral            32    'h1      
+  byte_en               da(integral)        4     -        
+    [0]                 integral            16    'h1      
+    [1]                 integral            16    'h1      
+    [2]                 integral            16    'h1      
+    [3]                 integral            16    'h1      
+  byte_en_first_custom  integral            1     'h1      
+  byte_en_last_custom   integral            1     'h0      
+  byte_en_last          integral            16    'h0      
+  tr_size_in_bytes      integral            32    'h1      
+  transaction_cycles    integral            32    'h0      
+  op_type               axi_op_type_t       32    AXI_WRITE
+  req_res               req_res_identifier  32    REQUEST  
+  bresp                 integral            2     'h0X     
+  rresp                 da(integral)        0     -        
+-----------------------------------------------------------
+
+------------------------------****************************END****************************************----------------------------
+
+
+
+------------------------****************************START****************************************-------------------------
+monitor [write req packet=1]
+-----------------------------------------------------------
+Name                    Type                Size  Value    
+-----------------------------------------------------------
+t                       uvm_sequence_item   -     @4770    
+  id                    integral            32    'h400    
+  prot                  integral            3     'h0X     
+  addr                  integral            32    'h4      
+  data                  da(integral)        4     -        
+    [0]                 integral            128   'h14     
+    [1]                 integral            128   'h0      
+    [2]                 integral            128   'h0      
+    [3]                 integral            128   'h0      
+  burst_length          integral            32    'h4      
+  burst_type            integral            32    'h1      
+  byte_en               da(integral)        4     -        
+    [0]                 integral            16    'h1      
+    [1]                 integral            16    'h1      
+    [2]                 integral            16    'h1      
+    [3]                 integral            16    'h1      
+  byte_en_first_custom  integral            1     'h1      
+  byte_en_last_custom   integral            1     'h0      
+  byte_en_last          integral            16    'h0      
+  tr_size_in_bytes      integral            32    'h1      
+  transaction_cycles    integral            32    'h0      
+  op_type               axi_op_type_t       32    AXI_WRITE
+  req_res               req_res_identifier  32    REQUEST  
+  bresp                 integral            2     'h0X     
+  rresp                 da(integral)        0     -        
+-----------------------------------------------------------
+
+------------------------------****************************END****************************************----------------------------
+
+
+
+------------------------****************************START****************************************-------------------------
+monitor [write req packet=2]
+-----------------------------------------------------------
+Name                    Type                Size  Value    
+-----------------------------------------------------------
+t                       uvm_sequence_item   -     @5740    
+  id                    integral            32    'h400    
+  prot                  integral            3     'h0X     
+  addr                  integral            32    'h8      
+  data                  da(integral)        4     -        
+    [0]                 integral            128   'h1e     
+    [1]                 integral            128   'h0      
+    [2]                 integral            128   'h0      
+    [3]                 integral            128   'h0      
+  burst_length          integral            32    'h4      
+  burst_type            integral            32    'h1      
+  byte_en               da(integral)        4     -        
+    [0]                 integral            16    'h1      
+    [1]                 integral            16    'h1      
+    [2]                 integral            16    'h1      
+    [3]                 integral            16    'h1      
+  byte_en_first_custom  integral            1     'h1      
+  byte_en_last_custom   integral            1     'h0      
+  byte_en_last          integral            16    'h0      
+  tr_size_in_bytes      integral            32    'h1      
+  transaction_cycles    integral            32    'h0      
+  op_type               axi_op_type_t       32    AXI_WRITE
+  req_res               req_res_identifier  32    REQUEST  
+  bresp                 integral            2     'h0X     
+  rresp                 da(integral)        0     -        
+-----------------------------------------------------------
+
+------------------------------****************************END****************************************----------------------------
+
+
+
+------------------------****************************START****************************************-------------------------
+monitor [write req packet=3]
+-----------------------------------------------------------
+Name                    Type                Size  Value    
+-----------------------------------------------------------
+t                       uvm_sequence_item   -     @6570    
+  id                    integral            32    'h400    
+  prot                  integral            3     'h0X     
+  addr                  integral            32    'hc      
+  data                  da(integral)        4     -        
+    [0]                 integral            128   'h28     
+    [1]                 integral            128   'h0      
+    [2]                 integral            128   'h0      
+    [3]                 integral            128   'h0      
+  burst_length          integral            32    'h4      
+  burst_type            integral            32    'h1      
+  byte_en               da(integral)        4     -        
+    [0]                 integral            16    'h1      
+    [1]                 integral            16    'h1      
+    [2]                 integral            16    'h1      
+    [3]                 integral            16    'h1      
+  byte_en_first_custom  integral            1     'h1      
+  byte_en_last_custom   integral            1     'h0      
+  byte_en_last          integral            16    'h0      
+  tr_size_in_bytes      integral            32    'h1      
+  transaction_cycles    integral            32    'h0      
+  op_type               axi_op_type_t       32    AXI_WRITE
+  req_res               req_res_identifier  32    REQUEST  
+  bresp                 integral            2     'h0X     
+  rresp                 da(integral)        0     -        
+-----------------------------------------------------------
+
+------------------------------****************************END****************************************----------------------------
+
+
+
+------------------------****************************START****************************************-------------------------
+monitor [write req packet=4]
+-----------------------------------------------------------
+Name                    Type                Size  Value    
+-----------------------------------------------------------
+t                       uvm_sequence_item   -     @7505    
+  id                    integral            32    'h400    
+  prot                  integral            3     'h0X     
+  addr                  integral            32    'h10     
+  data                  da(integral)        4     -        
+    [0]                 integral            128   'h32     
+    [1]                 integral            128   'h0      
+    [2]                 integral            128   'h0      
+    [3]                 integral            128   'h0      
+  burst_length          integral            32    'h4      
+  burst_type            integral            32    'h1      
+  byte_en               da(integral)        4     -        
+    [0]                 integral            16    'h1      
+    [1]                 integral            16    'h1      
+    [2]                 integral            16    'h1      
+    [3]                 integral            16    'h1      
+  byte_en_first_custom  integral            1     'h1      
+  byte_en_last_custom   integral            1     'h0      
+  byte_en_last          integral            16    'h0      
+  tr_size_in_bytes      integral            32    'h1      
+  transaction_cycles    integral            32    'h0      
+  op_type               axi_op_type_t       32    AXI_WRITE
+  req_res               req_res_identifier  32    REQUEST  
+  bresp                 integral            2     'h0X     
+  rresp                 da(integral)        0     -        
+-----------------------------------------------------------
+
+------------------------------****************************END****************************************----------------------------
+
+
+
+------------------------****************************START****************************************-------------------------
+monitor [write req packet=5]
+-----------------------------------------------------------
+Name                    Type                Size  Value    
+-----------------------------------------------------------
+t                       uvm_sequence_item   -     @8360    
+  id                    integral            32    'h400    
+  prot                  integral            3     'h0X     
+  addr                  integral            32    'h14     
+  data                  da(integral)        4     -        
+    [0]                 integral            128   'h3c     
+    [1]                 integral            128   'h0      
+    [2]                 integral            128   'h0      
+    [3]                 integral            128   'h0      
+  burst_length          integral            32    'h4      
+  burst_type            integral            32    'h1      
+  byte_en               da(integral)        4     -        
+    [0]                 integral            16    'h1      
+    [1]                 integral            16    'h1      
+    [2]                 integral            16    'h1      
+    [3]                 integral            16    'h1      
+  byte_en_first_custom  integral            1     'h1      
+  byte_en_last_custom   integral            1     'h0      
+  byte_en_last          integral            16    'h0      
+  tr_size_in_bytes      integral            32    'h1      
+  transaction_cycles    integral            32    'h0      
+  op_type               axi_op_type_t       32    AXI_WRITE
+  req_res               req_res_identifier  32    REQUEST  
+  bresp                 integral            2     'h0X     
+  rresp                 da(integral)        0     -        
+-----------------------------------------------------------
+
+------------------------------****************************END****************************************----------------------------
+
+
+
+------------------------****************************START****************************************-------------------------
+monitor [write req packet=6]
+-----------------------------------------------------------
+Name                    Type                Size  Value    
+-----------------------------------------------------------
+t                       uvm_sequence_item   -     @8740    
+  id                    integral            32    'h400    
+  prot                  integral            3     'h0X     
+  addr                  integral            32    'h18     
+  data                  da(integral)        4     -        
+    [0]                 integral            128   'h46     
+    [1]                 integral            128   'h0      
+    [2]                 integral            128   'h0      
+    [3]                 integral            128   'h0      
+  burst_length          integral            32    'h4      
+  burst_type            integral            32    'h1      
+  byte_en               da(integral)        4     -        
+    [0]                 integral            16    'h1      
+    [1]                 integral            16    'h1      
+    [2]                 integral            16    'h1      
+    [3]                 integral            16    'h1      
+  byte_en_first_custom  integral            1     'h1      
+  byte_en_last_custom   integral            1     'h0      
+  byte_en_last          integral            16    'h0      
+  tr_size_in_bytes      integral            32    'h1      
+  transaction_cycles    integral            32    'h0      
+  op_type               axi_op_type_t       32    AXI_WRITE
+  req_res               req_res_identifier  32    REQUEST  
+  bresp                 integral            2     'h0X     
+  rresp                 da(integral)        0     -        
+-----------------------------------------------------------
+
+------------------------------****************************END****************************************----------------------------
+
+
+
+------------------------****************************START****************************************-------------------------
+monitor [write req packet=7]
+-----------------------------------------------------------
+Name                    Type                Size  Value    
+-----------------------------------------------------------
+t                       uvm_sequence_item   -     @9150    
+  id                    integral            32    'h400    
+  prot                  integral            3     'h0X     
+  addr                  integral            32    'h1c     
+  data                  da(integral)        4     -        
+    [0]                 integral            128   'h50     
+    [1]                 integral            128   'h0      
+    [2]                 integral            128   'h0      
+    [3]                 integral            128   'h0      
+  burst_length          integral            32    'h4      
+  burst_type            integral            32    'h1      
+  byte_en               da(integral)        4     -        
+    [0]                 integral            16    'h1      
+    [1]                 integral            16    'h1      
+    [2]                 integral            16    'h1      
+    [3]                 integral            16    'h1      
+  byte_en_first_custom  integral            1     'h1      
+  byte_en_last_custom   integral            1     'h0      
+  byte_en_last          integral            16    'h0      
+  tr_size_in_bytes      integral            32    'h1      
+  transaction_cycles    integral            32    'h0      
+  op_type               axi_op_type_t       32    AXI_WRITE
+  req_res               req_res_identifier  32    REQUEST  
+  bresp                 integral            2     'h0X     
+  rresp                 da(integral)        0     -        
+-----------------------------------------------------------
+
+------------------------------****************************END****************************************----------------------------
+
+
+
+------------------------****************************START****************************************-------------------------
+monitor [write req packet=8]
+-----------------------------------------------------------
+Name                    Type                Size  Value    
+-----------------------------------------------------------
+t                       uvm_sequence_item   -     @9540    
+  id                    integral            32    'h400    
+  prot                  integral            3     'h0X     
+  addr                  integral            32    'h20     
+  data                  da(integral)        4     -        
+    [0]                 integral            128   'h5a     
+    [1]                 integral            128   'h0      
+    [2]                 integral            128   'h0      
+    [3]                 integral            128   'h0      
+  burst_length          integral            32    'h4      
+  burst_type            integral            32    'h1      
+  byte_en               da(integral)        4     -        
+    [0]                 integral            16    'h1      
+    [1]                 integral            16    'h1      
+    [2]                 integral            16    'h1      
+    [3]                 integral            16    'h1      
+  byte_en_first_custom  integral            1     'h1      
+  byte_en_last_custom   integral            1     'h0      
+  byte_en_last          integral            16    'h0      
+  tr_size_in_bytes      integral            32    'h1      
+  transaction_cycles    integral            32    'h0      
+  op_type               axi_op_type_t       32    AXI_WRITE
+  req_res               req_res_identifier  32    REQUEST  
+  bresp                 integral            2     'h0X     
+  rresp                 da(integral)        0     -        
+-----------------------------------------------------------
+
+------------------------------****************************END****************************************----------------------------
+
+
+
+------------------------****************************START****************************************-------------------------
+monitor [write req packet=9]
+-----------------------------------------------------------
+Name                    Type                Size  Value    
+-----------------------------------------------------------
+t                       uvm_sequence_item   -     @9890    
+  id                    integral            32    'h400    
+  prot                  integral            3     'h0X     
+  addr                  integral            32    'h24     
+  data                  da(integral)        4     -        
+    [0]                 integral            128   'h64     
+    [1]                 integral            128   'h0      
+    [2]                 integral            128   'h0      
+    [3]                 integral            128   'h0      
+  burst_length          integral            32    'h4      
+  burst_type            integral            32    'h1      
+  byte_en               da(integral)        4     -        
+    [0]                 integral            16    'h1      
+    [1]                 integral            16    'h1      
+    [2]                 integral            16    'h1      
+    [3]                 integral            16    'h1      
+  byte_en_first_custom  integral            1     'h1      
+  byte_en_last_custom   integral            1     'h0      
+  byte_en_last          integral            16    'h0      
+  tr_size_in_bytes      integral            32    'h1      
+  transaction_cycles    integral            32    'h0      
+  op_type               axi_op_type_t       32    AXI_WRITE
+  req_res               req_res_identifier  32    REQUEST  
+  bresp                 integral            2     'h0X     
+  rresp                 da(integral)        0     -        
+-----------------------------------------------------------
+
+------------------------------****************************END****************************************----------------------------
+
