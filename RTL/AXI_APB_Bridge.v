@@ -431,21 +431,17 @@ module AXI_APB_Bridge #(
                 2'b00:
                 begin
                     case(sampled_wsize)
-                        3'b000://32 bits                // Changed by Aiinash. From 2'b00, 2'b01, 2'b10, 2'b11. 
+                        3'b000://8 bits                // Changed by Abinash. From 2'b00, 2'b01, 2'b10, 2'b11. 
                         begin
                             sampled_address<=sampled_address+1;        
                         end
-                        3'b001://8 bits
+                        3'b001://16 bits
                         begin
                             sampled_address<=sampled_address+2;
                         end
-                        3'b010://16 bits
+                        3'b010://32 bits
                         begin
                             sampled_address<=sampled_address+4;
-                        end
-                        3'b011://32 bits
-                        begin
-                            sampled_address<=sampled_address+8;
                         end
 
                         default : sampled_address<=sampled_address; // Added by Abinash as changed the case conditions from 2' to 3'
@@ -540,7 +536,7 @@ module AXI_APB_Bridge #(
         end
         else if(present_state==IDLE_STATE && AWVALID==1'b1)
         begin
-            sampled_wlen<=AWLEN + 1'b1; // Chaned by Abinash. From sampled_wlen<=AWLEN;
+            sampled_wlen<=AWLEN + 1'b1; // Changed by Abinash. From sampled_wlen<=AWLEN;
         end
         else
         begin

@@ -42,8 +42,6 @@ function uvm_sequence_item axi_adapter::reg2bus (const ref uvm_reg_bus_op rw);
    //if (bus == null)
    //`uvm_fatal("NULL_BUS", "Failed to create axi_seq_item in reg2bus()")
 
-    `uvm_info("reg2bus", $sformatf("helloooo"), UVM_DEBUG);
-
   if (fix_tr_size == 1)
     tr_size = fixed_tr_size;
   else if (reg_item.element_kind != UVM_MEM) begin

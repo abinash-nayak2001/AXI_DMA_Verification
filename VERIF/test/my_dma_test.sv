@@ -59,10 +59,11 @@ endclass
      pw_seq.write_burst('h10, wr_data,burst_length, 'hF,env.master_agt_1.sqr,'d4);
      #1000;
 
-     wr_data    = new[2];
+     wr_data    = new[3];
      wr_data[0]    = 'h10;
      wr_data[1]    = 'h20;
-     pw_seq.write_burst('h202000, wr_data, 2, 'hF,env.master_agt_1.sqr,'d4);
+     wr_data[2]    = 'h30;
+     pw_seq.write_burst('h202000, wr_data, 3, 'hF,env.master_agt_1.sqr,'d4);
      //dma_seq.start(env.master_agt_1.sqr);
 
     // dma_seq.dma_config(dma_cfg.start_address,dma_cfg.end_address,dma_cfg.no_of_bytes,dma_cfg.no_of_transfers,dma_cfg.core,dma_cfg.ch,dma_cfg.m_no,env.master_agt_1.sqr); 

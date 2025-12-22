@@ -21,7 +21,7 @@
 
 FILELIST     ?= $(PROJ)/axi_dma_filelist.f
 COV_FILELIST ?= $(PROJ)/cov_filelist.f
-TEST         ?= my_dma_test
+TEST         ?= axi_interconnect_basic_test
 LOG_DIR      ?= logs/$(TEST)
 #SEED        ?= random
 COUNTER      := $(shell date +%Y_%m_%d_%H_%M_%S)

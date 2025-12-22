@@ -598,7 +598,7 @@ interface axi_footprint_interface #(int DW=32, int AW=32, int ID_W =10);
          t.burst_length = axi_monitor_cb.awlen;
         // burst_value = axi_monitor_cb.awlen;
 
-        $display($time,"@@@@@@@@@@@@@@@@@_mon_aw burst_length =%0d aw_len=%0d",t.burst_length,axi_monitor_cb.awlen);
+        //$display($time,"@@@@@@@@@@@@@@@@@_mon_aw burst_length =%0d aw_len=%0d",t.burst_length,axi_monitor_cb.awlen);
          t.size = axi_monitor_cb.awsize;
          t.burst_type = axi_monitor_cb.awburst;
          t.prot = axi_monitor_cb.awprot;
@@ -606,7 +606,7 @@ interface axi_footprint_interface #(int DW=32, int AW=32, int ID_W =10);
       //   t.data = new[()+1];
        //  t.byte_en = new[(axi_monitor_cb.awlen)+1];
         
-         $display($time,"!!!!!!!!!!!!!!! mon_aw data_size =%0d stobe_size=%0d",t.data.size,t.byte_en.size);
+         //$display($time,"!!!!!!!!!!!!!!! mon_aw data_size =%0d stobe_size=%0d",t.data.size,t.byte_en.size);
        
       end else begin
             //`uvm_fatal("AXI MONITOR :: AW", "AWVALID lowered before AWREADY was set")
@@ -633,8 +633,6 @@ interface axi_footprint_interface #(int DW=32, int AW=32, int ID_W =10);
          while (axi_monitor_cb.wready !== 1'b1) @(axi_monitor_cb);
          if (axi_monitor_cb.wvalid === 1'b1) begin
             qu_data.push_back(axi_monitor_cb.wdata); 
-            $display($time,"data_write_queue_array =%0p",qu_data);
-            $display($time,"data_write_queue =%0h",axi_monitor_cb.wdata);
             qu_storb.push_back(axi_monitor_cb.wstrb);  
             i++;
             //check for reset
